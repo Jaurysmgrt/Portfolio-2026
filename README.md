@@ -1,4 +1,4 @@
-# Plateforme de memes (nom provisoire)
+# T'as la ref ?
 
 Moteur de recherche de memes et de références Internet, avec un studio d'administration séparé.
 
